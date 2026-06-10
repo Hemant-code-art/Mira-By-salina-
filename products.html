@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - MIRA by Salina</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@100..900&family=Sacramento&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="cyber-girly">
+    <div class="glow-bg"></div>
+    <div class="particles"></div>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand-name">
+                <span class="mira">MIRA</span>
+                <span class="by-salina">by salina</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html" class="active">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="cart.html" class="cart-link"><i class="fas fa-shopping-bag"></i> <span class="cart-count">0</span></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Products Page Header -->
+    <section class="page-header">
+        <h1>Our Collection</h1>
+        <p>Browse our beautiful handmade Nepali Kurthi collection</p>
+    </section>
+
+    <!-- Filters and Products -->
+    <div class="products-container">
+        <!-- Filters Sidebar -->
+        <aside class="filters-sidebar">
+            <div class="filter-group">
+                <h3>Fit Type</h3>
+                <p style="color: var(--primary); font-weight: 600; font-size: 0.9rem; letter-spacing: 1px;">100% CUSTOMIZED ONLY</p>
+                <p style="color: var(--text-dim); font-size: 0.8rem; margin-top: 0.5rem;">All products are tailored to your exact measurements.</p>
+            </div>
+
+            <div class="filter-group">
+                <h3>Your Measurements</h3>
+                <div class="sidebar-measurements">
+                    <div class="sidebar-measure-item">
+                        <label>Length</label>
+                        <select id="s-length" onchange="syncMeasurements('length', this.value)">
+                            <option value="">--</option>
+                            <!-- Will be populated by JS -->
+                        </select>
+                    </div>
+                    <div class="sidebar-measure-item">
+                        <label>Bust</label>
+                        <select id="s-bust" onchange="syncMeasurements('bust', this.value)">
+                            <option value="">--</option>
+                        </select>
+                    </div>
+                    <div class="sidebar-measure-item">
+                        <label>Waist</label>
+                        <select id="s-waist" onchange="syncMeasurements('waist', this.value)">
+                            <option value="">--</option>
+                        </select>
+                    </div>
+                    <div class="sidebar-measure-item">
+                        <label>Hip</label>
+                        <select id="s-hip" onchange="syncMeasurements('hip', this.value)">
+                            <option value="">--</option>
+                        </select>
+                    </div>
+                    <div class="sidebar-measure-item">
+                        <label>Sleeve</label>
+                        <select id="s-sleeve" onchange="syncMeasurements('sleeve', this.value)">
+                            <option value="">--</option>
+                        </select>
+                    </div>
+                </div>
+                <p style="font-size: 0.7rem; color: var(--primary); margin-top: 1rem; text-align: center;">Values in inches (")</p>
+            </div>
+
+            <div class="filter-group">
+                <h3>Measurement Guide</h3>
+                <div class="guide-item">
+                    <span class="guide-dot"></span>
+                    <div>
+                        <strong>Length:</strong>
+                        <p>Shoulder to desired hem.</p>
+                    </div>
+                </div>
+                <div class="guide-item">
+                    <span class="guide-dot"></span>
+                    <div>
+                        <strong>Bust (Net):</strong>
+                        <p>Fullest part of chest.</p>
+                    </div>
+                </div>
+                <div class="guide-item">
+                    <span class="guide-dot"></span>
+                    <div>
+                        <strong>Waist:</strong>
+                        <p>Natural waistline.</p>
+                    </div>
+                </div>
+                <div class="guide-item">
+                    <span class="guide-dot"></span>
+                    <div>
+                        <strong>Hip:</strong>
+                        <p>Fullest part of hips.</p>
+                    </div>
+                </div>
+            </div>
+
+            <p style="color: var(--text-dim); font-size: 0.8rem; line-height: 1.4; padding: 1rem; background: rgba(255,255,255,0.02); border-radius: 15px;">
+                <i class="fas fa-info-circle" style="color: var(--primary);"></i> 
+                Need help? Contact us for a virtual measurement session.
+            </p>
+        </aside>
+
+        <!-- Products Grid -->
+        <main class="products-main">
+            <div class="products-header">
+                <p>Showing <span id="product-count">12</span> products</p>
+                <select id="sort-by" onchange="sortProducts()">
+                    <option value="newest">Newest</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="name">Name: A to Z</option>
+                </select>
+            </div>
+
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be loaded here by JavaScript -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>MIRA by Salina</h3>
+                <p>Authentic handmade Nepali Kurthi with modern elegance</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="products.html">Shop</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Email: info@mirabysalina.com</p>
+                <p>Phone: +977-1-XXXX-XXXX</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 MIRA by Salina. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Product Detail Modal -->
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeProductModal()">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modal-image" src="" alt="">
+                </div>
+                <div class="modal-details">
+                    <h2 id="modal-title"></h2>
+                    <div class="modal-price">
+                        <span class="price" id="modal-price"></span>
+                        <span class="original-price" id="modal-original-price"></span>
+                    </div>
+                    <p class="modal-description" id="modal-description"></p>
+                    
+                    <div class="modal-options">
+                        <div class="custom-measurements">
+                            <h4>Custom Measurements (inches)</h4>
+                            <div class="measurements-grid">
+                                <div class="measure-input">
+                                    <label>Length</label>
+                                    <select id="m-length">
+                                        <option value="">--</option>
+                                    </select>
+                                </div>
+                                <div class="measure-input">
+                                    <label>Height</label>
+                                    <select id="m-height">
+                                        <option value="">--</option>
+                                    </select>
+                                </div>
+                                <div class="measure-input">
+                                    <label>Waist</label>
+                                    <select id="m-waist">
+                                        <option value="">--</option>
+                                    </select>
+                                </div>
+                                <div class="measure-input">
+                                    <label>Bust (Net)</label>
+                                    <select id="m-bust">
+                                        <option value="">--</option>
+                                    </select>
+                                </div>
+                                <div class="measure-input">
+                                    <label>Hip</label>
+                                    <select id="m-hip">
+                                        <option value="">--</option>
+                                    </select>
+                                </div>
+                                <div class="measure-input">
+                                    <label>Neck</label>
+                                    <select id="m-neck">
+                                        <option value="">--</option>
+                                    </select>
+                                </div>
+                                <div class="measure-input">
+                                    <label>Sleeve (Hand)</label>
+                                    <select id="m-sleeve">
+                                        <option value="">--</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="option-group">
+                            <label>Quantity:</label>
+                            <div class="quantity-selector">
+                                <button class="qty-btn" onclick="decrementQty()">-</button>
+                                <input type="number" id="quantity" value="1" min="1">
+                                <button class="qty-btn" onclick="incrementQty()">+</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary btn-large" onclick="addToCart()">Add to Cart</button>
+                    <button class="btn btn-secondary" onclick="addToWishlist()"><i class="fas fa-heart"></i> Add to Wishlist</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

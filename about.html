@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - MIRA by Salina</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@100..900&family=Sacramento&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="cyber-girly">
+    <div class="glow-bg"></div>
+    <div class="particles"></div>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand-name">
+                <span class="mira">MIRA</span>
+                <span class="by-salina">by salina</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Shop</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="cart.html" class="cart-link"><i class="fas fa-shopping-bag"></i> <span class="cart-count">0</span></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Header -->
+    <section class="page-header">
+        <h1>About MIRA by Salina</h1>
+        <p>Crafting tradition with passion</p>
+    </section>
+
+    <!-- About Content -->
+    <section class="about-section">
+        <div class="about-grid">
+            <div class="about-text">
+                <h2>Our Story</h2>
+                <p>MIRA by Salina was born from a passion for preserving traditional Nepali craftsmanship while embracing modern design. What started as a dream to share authentic handmade Kurthi with the world has blossomed into a thriving business.</p>
+                <p>Each piece in our collection is carefully handcrafted by skilled artisans in Nepal, ensuring that every garment carries the soul of traditional craftsmanship combined with contemporary elegance.</p>
+            </div>
+            <div class="about-image">
+                <div class="image-wrapper">
+                    <img src="kurthi-black-2.jpg" alt="Our Craftsmanship">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Values -->
+    <section class="mission-values">
+        <h2>Our Mission & Values</h2>
+        <div class="values-grid">
+            <div class="value-card">
+                <i class="fas fa-gem"></i>
+                <h3>Quality Excellence</h3>
+                <p>We use only the finest materials and traditional techniques to create garments that last a lifetime.</p>
+            </div>
+            <div class="value-card">
+                <i class="fas fa-globe"></i>
+                <h3>Global Reach</h3>
+                <p>Sharing the beauty of Nepali culture with communities around the world.</p>
+            </div>
+            <div class="value-card">
+                <i class="fas fa-people-carry"></i>
+                <h3>Community Support</h3>
+                <p>We support local artisans and communities by providing fair wages and sustainable employment.</p>
+            </div>
+            <div class="value-card">
+                <i class="fas fa-leaf"></i>
+                <h3>Sustainability</h3>
+                <p>Committed to eco-friendly practices and sustainable production methods.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+        <h2>Meet Our Team</h2>
+        <div class="team-grid">
+            <div class="team-member">
+                <div class="member-image" style="background: none; overflow: hidden;">
+                    <img src="kurthi-black-3.jpg" alt="Salina" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <h3>Salina</h3>
+                <p>Founder & Creative Director</p>
+                <p class="member-bio">Passionate about preserving traditional Nepali craftsmanship and bringing it to the global market.</p>
+            </div>
+            <div class="team-member">
+                <div class="member-image">D</div>
+                <h3>Devi</h3>
+                <p>Master Artisan</p>
+                <p class="member-bio">With 20+ years of experience in traditional Nepali weaving techniques.</p>
+            </div>
+            <div class="team-member">
+                <div class="member-image">R</div>
+                <h3>Ravi</h3>
+                <p>Operations Manager</p>
+                <p class="member-bio">Ensuring every product meets our high standards of quality and excellence.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <h2>Get in Touch</h2>
+        <div class="contact-grid">
+            <div class="contact-form-wrapper">
+                <form class="contact-form" onsubmit="submitContactForm(event)">
+                    <div class="form-group">
+                        <label>Your Name</label>
+                        <input type="text" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Subject</label>
+                        <input type="text" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Address</h4>
+                        <p>Kathmandu, Nepal</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+977-1-XXXX-XXXX</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>info@mirabysalina.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>Business Hours</h4>
+                        <p>Monday - Friday: 9:00 AM - 5:00 PM<br>Saturday: 10:00 AM - 3:00 PM<br>Sunday: Closed</p>
+                    </div>
+                </div>
+
+                <h4 style="margin-top: 2rem;">Follow Us</h4>
+                <div class="social-links" style="font-size: 1.8rem; gap: 1rem;">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>MIRA by Salina</h3>
+                <p>Authentic handmade Nepali Kurthi with modern elegance</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="products.html">Shop</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Email: info@mirabysalina.com</p>
+                <p>Phone: +977-1-XXXX-XXXX</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 MIRA by Salina. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
